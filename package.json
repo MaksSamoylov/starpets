@@ -1,0 +1,19 @@
+{
+  "name": "starpets-qa",
+  "version": "1.0.0",
+  "description": "QA Automation framework for StarPets",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui",
+    "report": "playwright show-report",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2",
+    "ajv": "^8.20.0",
+    "genson-js": "^0.0.8",
+    "typescript": "^5.9.3"
+  }
+}
